@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Arduino
+*.d
+*.eep
+*.elf
+*.hex
+*.o
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+.hook_state
+.hook_state.lock
+*.log
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
